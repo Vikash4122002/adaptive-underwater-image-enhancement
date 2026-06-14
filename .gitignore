@@ -1,0 +1,24 @@
+# Model weights (too large for git)
+weights/
+yolov8s-world.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Generated images
+static/images/uploads/
+static/images/results/
+
+# Logs
+app.log

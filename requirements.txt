@@ -1,0 +1,11 @@
+flask
+numpy
+opencv-python
+scipy
+scikit-image
+pillow
+matplotlib
+ultralytics
+pandas
+git+https://github.com/ultralytics/CLIP.git
+
